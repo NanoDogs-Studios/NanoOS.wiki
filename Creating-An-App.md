@@ -49,3 +49,16 @@ here is a tutorial video to get you started with Unity UI
 
 
 ![WindowMaking](https://github.com/user-attachments/assets/5e6dbd66-0419-46d1-849e-17a56a21b3a7)
+
+4. Attaching it to the OS
+This is extremely simple, first, you will need to rename your Window, then drag it into the `NanoOS`, `Assets`, `Custom`, and `Windows` folder.
+Then, go back to `Assets` (or where you put your AppAsset) and Drag that Prefab that you just made into the `Window Prefab` box. here's a tutorial video on how to do this.
+
+![SetWindow](https://github.com/user-attachments/assets/2d7603b1-9b41-49ce-b92e-0ca3b8553519)
+
+Lastly, Attaching it. This is very easy! First, go to the `OS` Scene, next Click `OS Canvas` and click the `+` under the `Apps` heading on the OS Manager Component, and drag in your App Asset.
+
+![assign](https://github.com/user-attachments/assets/f47084fb-b34b-45bd-a381-793140f6254e)
+
+Now you have your own app! Even if you change the prefab (do not change it in the scene you created before, double-click your prefab to open it in prefab edit mode), the window will change automatically.
+
