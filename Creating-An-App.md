@@ -42,7 +42,7 @@ now, open the `Scenes` folder in the `Project` window
 `Right Click > Create > Scene > Scene`
 Call it whatever you desire
 Open it, then Right-click on the `Hierarchy` Window and then `UI`, `Canvas`.
-go back to the `Project` window, go back to `Assets` then go to `NanoOS`, `Assets`, `Built-In`, `Windows`, and Drag and Drop the `NanoBrowser` into your Canvas in the `Hierarchy` window.
+go back to the `Project` window, go back to `Assets` then go to `NanoOS`, `Assets`, `Built-In`, `Windows`, and Drag and Drop the `WindowTemplate` into your Canvas in the `Hierarchy` window.
 Scroll out until you see the Window.
 You may customize this to your liking, just be sure not to remove any components from the whole window, and make sure you do not put objects underneath the Topbar Object.
 here is a tutorial video to get you started with Unity UI
