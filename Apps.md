@@ -16,3 +16,6 @@ This Script is also responsible for spawning a Window using `WindowPrefab`
 # `App`
 
 # `AppBehaviour`
+
+# `NanoOS.Editor.AppBuilder`
+The AppBuilder is a wizard within the Unity Editor used for modders/anyone who is creating in NanoOS to create apps.
